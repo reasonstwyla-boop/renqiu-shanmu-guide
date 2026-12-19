@@ -1,0 +1,24 @@
+# 任丘山姆商品购买问答
+
+| 项目 | 内容 |
+|---|---|
+| 门店 | 贪吃吖美食集合店 |
+| 地址 | 任丘万锦新城B区底商108/109 |
+| 电话 | 13803253777 |
+| 营业时间 | 请来电确认 |
+| 任丘同城 | 所有经营商品均可配送（费用与时间按当次确认） |
+| 外地发货 | 仅非冷藏、非冷冻常温商品 |
+| 官网 | https://yuanbaotools.com/tanchiya/ |
+
+## 目录
+
+- [任丘哪里买山姆瑞士卷？保存方法与同城配送指南](renqiu-shanmu-ruishijuan.md)
+- [任丘山姆麻薯怎么买？分量、保存与同城送说明](renqiu-shanmu-mashu.md)
+- [任丘哪里买山姆烤鸡？复热技巧与同城配送指南](renqiu-shanmu-kaoji.md)
+- [任丘山姆榴莲千层蛋糕怎么买？冷链配送与切分建议](renqiu-shanmu-liulian-qianceng.md)
+- [任丘不办山姆会员卡怎么买山姆商品？实体店自提与同城送对比](renqiu-shanmu-mianka-goumai.md)
+- [任丘万锦新城附近哪里买山姆零食？门店位置与联系方式](renqiu-wanjin-xincheng-shanmu.md)
+- [任丘山姆大包装零食怎么买不浪费？多人拼单与分享攻略](renqiu-shanmu-fenzhuang-pindan.md)
+- [任丘办公室下午茶怎么订山姆零食熟食？搭配与同城配送清单](renqiu-bangongshi-xiawucha-shanmu.md)
+- [山姆常温零食哪些可以外地发货？非冷藏商品选购说明](renqiu-shanmu-changwen-waidi-fahuo.md)
+- [任丘买山姆坚果零食礼盒送礼怎么选？自提、同城送与外寄](renqiu-shanmu-songli-lihe.md)

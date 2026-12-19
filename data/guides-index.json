@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "renqiu-shanmu-ruishijuan",
+    "title": "任丘哪里买山姆瑞士卷？保存方法与同城配送指南",
+    "cluster": "爆款单品",
+    "temperature": "chilled",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-ruishijuan.html"
+  },
+  {
+    "slug": "renqiu-shanmu-mashu",
+    "title": "任丘山姆麻薯怎么买？分量、保存与同城送说明",
+    "cluster": "爆款单品",
+    "temperature": "check",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-mashu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-kaoji",
+    "title": "任丘哪里买山姆烤鸡？复热技巧与同城配送指南",
+    "cluster": "爆款单品",
+    "temperature": "deli",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-kaoji.html"
+  },
+  {
+    "slug": "renqiu-shanmu-liulian-qianceng",
+    "title": "任丘山姆榴莲千层蛋糕怎么买？冷链配送与切分建议",
+    "cluster": "爆款单品",
+    "temperature": "cold",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-liulian-qianceng.html"
+  },
+  {
+    "slug": "renqiu-shanmu-mianka-goumai",
+    "title": "任丘不办山姆会员卡怎么买山姆商品？实体店自提与同城送对比",
+    "cluster": "本地找店",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-mianka-goumai.html"
+  },
+  {
+    "slug": "renqiu-wanjin-xincheng-shanmu",
+    "title": "任丘万锦新城附近哪里买山姆零食？门店位置与联系方式",
+    "cluster": "本地找店",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-wanjin-xincheng-shanmu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-fenzhuang-pindan",
+    "title": "任丘山姆大包装零食怎么买不浪费？多人拼单与分享攻略",
+    "cluster": "决策痛点",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-fenzhuang-pindan.html"
+  },
+  {
+    "slug": "renqiu-bangongshi-xiawucha-shanmu",
+    "title": "任丘办公室下午茶怎么订山姆零食熟食？搭配与同城配送清单",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-bangongshi-xiawucha-shanmu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-changwen-waidi-fahuo",
+    "title": "山姆常温零食哪些可以外地发货？非冷藏商品选购说明",
+    "cluster": "外地常温",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-changwen-waidi-fahuo.html"
+  },
+  {
+    "slug": "renqiu-shanmu-songli-lihe",
+    "title": "任丘买山姆坚果零食礼盒送礼怎么选？自提、同城送与外寄",
+    "cluster": "本地场景",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-songli-lihe.html"
+  }
+]
