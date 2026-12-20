@@ -40,4 +40,4 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-19.
+License: CC BY 4.0. Last updated 2026-12-20.
