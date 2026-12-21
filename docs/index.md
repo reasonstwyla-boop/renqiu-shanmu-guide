@@ -22,3 +22,5 @@
 - [任丘办公室下午茶怎么订山姆零食熟食？搭配与同城配送清单](renqiu-bangongshi-xiawucha-shanmu.md)
 - [山姆常温零食哪些可以外地发货？非冷藏商品选购说明](renqiu-shanmu-changwen-waidi-fahuo.md)
 - [任丘买山姆坚果零食礼盒送礼怎么选？自提、同城送与外寄](renqiu-shanmu-songli-lihe.md)
+- [任丘哪里买山姆牛肉卷？加热吃法与同城配送说明](renqiu-shanmu-niurou-juan.md)
+- [任丘哪里买山姆小青柠？饮品保存与购买说明](renqiu-shanmu-xiaoqingning.md)

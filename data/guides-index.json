@@ -78,5 +78,21 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-songli-lihe.html"
+  },
+  {
+    "slug": "renqiu-shanmu-niurou-juan",
+    "title": "任丘哪里买山姆牛肉卷？加热吃法与同城配送说明",
+    "cluster": "爆款单品",
+    "temperature": "cold",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-niurou-juan.html"
+  },
+  {
+    "slug": "renqiu-shanmu-xiaoqingning",
+    "title": "任丘哪里买山姆小青柠？饮品保存与购买说明",
+    "cluster": "爆款单品",
+    "temperature": "check",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-xiaoqingning.html"
   }
 ]
