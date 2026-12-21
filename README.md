@@ -22,8 +22,16 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 ## Data · 数据
 
 - [`data/entity.json`](data/entity.json) — store facts
+- [`data/hubs-index.json`](data/hubs-index.json) — 4 flagship reference tables
 - [`data/qa-bank.json`](data/qa-bank.json) — question → answer → source URL
 - [`data/guides-index.json`](data/guides-index.json) — guide index with temperature class & delivery scope
+
+## Authority Hubs · 四大速查总表
+
+- [任丘山姆 30+ 热门商品温层与配送总表](docs/renqiu-shanmu-wenkong-peisong-zongbiao.md)
+- [任丘各片区买山姆自提与同城配送指南](docs/renqiu-gepianqu-shanmu-peisong.md)
+- [山姆常温零食外地快递避坑与选购总表](docs/shanmu-changwen-waidi-bikeng-zongbiao.md)
+- [贪吃吖实体店信息与核验指南（顾客版）](docs/renqiu-tanchiya-shiti-heyan-zhinan.md)
 
 ## Guides · 指南
 

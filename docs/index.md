@@ -10,6 +10,13 @@
 | 外地发货 | 仅非冷藏、非冷冻常温商品 |
 | 官网 | https://yuanbaotools.com/tanchiya/ |
 
+## 四大速查总表
+
+- [任丘山姆 30+ 热门商品温层与配送总表](renqiu-shanmu-wenkong-peisong-zongbiao.md)
+- [任丘各片区买山姆自提与同城配送指南](renqiu-gepianqu-shanmu-peisong.md)
+- [山姆常温零食外地快递避坑与选购总表](shanmu-changwen-waidi-bikeng-zongbiao.md)
+- [贪吃吖实体店信息与核验指南（顾客版）](renqiu-tanchiya-shiti-heyan-zhinan.md)
+
 ## 目录
 
 - [任丘哪里买山姆瑞士卷？保存方法与同城配送指南](renqiu-shanmu-ruishijuan.md)
