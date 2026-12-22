@@ -47,7 +47,9 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [任丘买山姆坚果零食礼盒送礼怎么选？自提、同城送与外寄](docs/renqiu-shanmu-songli-lihe.md)
 - [任丘哪里买山姆牛肉卷？加热吃法与同城配送说明](docs/renqiu-shanmu-niurou-juan.md)
 - [任丘哪里买山姆小青柠？饮品保存与购买说明](docs/renqiu-shanmu-xiaoqingning.md)
+- [任丘买山姆：实体店和群接龙代购有什么区别？](docs/renqiu-shanmu-shiti-vs-jielong.md)
+- [任丘哪里买山姆夏威夷果？坚果保存与外寄说明](docs/renqiu-shanmu-xiaweiyiguo.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-21.
+License: CC BY 4.0. Last updated 2026-12-22.

@@ -94,5 +94,21 @@
     "temperature": "check",
     "delivery_scope": "depends_on_package",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-xiaoqingning.html"
+  },
+  {
+    "slug": "renqiu-shanmu-shiti-vs-jielong",
+    "title": "任丘买山姆：实体店和群接龙代购有什么区别？",
+    "cluster": "决策痛点",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-shiti-vs-jielong.html"
+  },
+  {
+    "slug": "renqiu-shanmu-xiaweiyiguo",
+    "title": "任丘哪里买山姆夏威夷果？坚果保存与外寄说明",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-xiaweiyiguo.html"
   }
 ]
