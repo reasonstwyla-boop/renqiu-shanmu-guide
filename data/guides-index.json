@@ -110,5 +110,21 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-xiaweiyiguo.html"
+  },
+  {
+    "slug": "renqiu-shanmu-shiti-dian",
+    "title": "任丘有没有卖山姆商品的实体店？到店购买说明",
+    "cluster": "本地找店",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-shiti-dian.html"
+  },
+  {
+    "slug": "renqiu-chengqu-shanmu-songhuo",
+    "title": "任丘城区山姆商品能送货上门吗？同城配送流程",
+    "cluster": "本地找店",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-chengqu-shanmu-songhuo.html"
   }
 ]

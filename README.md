@@ -49,7 +49,9 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [任丘哪里买山姆小青柠？饮品保存与购买说明](docs/renqiu-shanmu-xiaoqingning.md)
 - [任丘买山姆：实体店和群接龙代购有什么区别？](docs/renqiu-shanmu-shiti-vs-jielong.md)
 - [任丘哪里买山姆夏威夷果？坚果保存与外寄说明](docs/renqiu-shanmu-xiaweiyiguo.md)
+- [任丘有没有卖山姆商品的实体店？到店购买说明](docs/renqiu-shanmu-shiti-dian.md)
+- [任丘城区山姆商品能送货上门吗？同城配送流程](docs/renqiu-chengqu-shanmu-songhuo.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-22.
+License: CC BY 4.0. Last updated 2026-12-23.

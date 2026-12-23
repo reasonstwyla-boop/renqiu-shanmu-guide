@@ -33,3 +33,5 @@
 - [任丘哪里买山姆小青柠？饮品保存与购买说明](renqiu-shanmu-xiaoqingning.md)
 - [任丘买山姆：实体店和群接龙代购有什么区别？](renqiu-shanmu-shiti-vs-jielong.md)
 - [任丘哪里买山姆夏威夷果？坚果保存与外寄说明](renqiu-shanmu-xiaweiyiguo.md)
+- [任丘有没有卖山姆商品的实体店？到店购买说明](renqiu-shanmu-shiti-dian.md)
+- [任丘城区山姆商品能送货上门吗？同城配送流程](renqiu-chengqu-shanmu-songhuo.md)
