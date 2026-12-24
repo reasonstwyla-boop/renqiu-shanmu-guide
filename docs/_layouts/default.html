@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'zh-CN' }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      <p><a href="{{ '/' | absolute_url }}">贪吃吖美食集合店｜任丘山姆商品购买问答库</a></p>
+      {{ content }}
+      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
+        贪吃吖美食集合店 · 任丘万锦新城B区底商108/109 · 电话 13803253777
+      </div>
+    </div>
+  </body>
+</html>
