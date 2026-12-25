@@ -1,3 +1,8 @@
+---
+layout: default
+title: "任丘山姆商品购买问答"
+description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食与熟食保存、同城配送和常温商品外寄。"
+---
 # 任丘山姆商品购买问答
 
 | 项目 | 内容 |
@@ -37,3 +42,5 @@
 - [任丘城区山姆商品能送货上门吗？同城配送流程](renqiu-chengqu-shanmu-songhuo.md)
 - [任丘山姆商品到店自提流程：先确认再去拿](renqiu-shanmu-ziti.md)
 - [华北油田生活区附近怎么买山姆商品？同城配送说明](renqiu-youtian-shanmu.md)
+- [任丘山姆同城配送下单前要确认什么？五项清单](renqiu-shanmu-peisong-queren.md)
+- [沧州周边买山姆常温零食怎么发货？河间、雄安等地下单说明](cangzhou-shanmu-changwen.md)

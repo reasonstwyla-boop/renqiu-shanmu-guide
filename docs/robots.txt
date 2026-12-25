@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reasonstwyla-boop.github.io/renqiu-shanmu-guide/sitemap.xml

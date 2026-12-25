@@ -142,5 +142,21 @@
     "temperature": "mixed",
     "delivery_scope": "depends_on_package",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-youtian-shanmu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-peisong-queren",
+    "title": "任丘山姆同城配送下单前要确认什么？五项清单",
+    "cluster": "决策痛点",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-peisong-queren.html"
+  },
+  {
+    "slug": "cangzhou-shanmu-changwen",
+    "title": "沧州周边买山姆常温零食怎么发货？河间、雄安等地下单说明",
+    "cluster": "本地找店",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/cangzhou-shanmu-changwen.html"
   }
 ]
