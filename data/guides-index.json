@@ -158,5 +158,21 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/cangzhou-shanmu-changwen.html"
+  },
+  {
+    "slug": "renqiu-nianhuo-shanmu",
+    "title": "任丘年货采购：山姆零食礼盒怎么选？",
+    "cluster": "本地场景",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-nianhuo-shanmu.html"
+  },
+  {
+    "slug": "renqiu-gongsi-tuangou-shanmu",
+    "title": "任丘公司员工福利、团建怎么采购山姆零食？",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-gongsi-tuangou-shanmu.html"
   }
 ]

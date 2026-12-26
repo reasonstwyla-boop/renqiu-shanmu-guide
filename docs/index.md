@@ -44,3 +44,5 @@ description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食
 - [华北油田生活区附近怎么买山姆商品？同城配送说明](renqiu-youtian-shanmu.md)
 - [任丘山姆同城配送下单前要确认什么？五项清单](renqiu-shanmu-peisong-queren.md)
 - [沧州周边买山姆常温零食怎么发货？河间、雄安等地下单说明](cangzhou-shanmu-changwen.md)
+- [任丘年货采购：山姆零食礼盒怎么选？](renqiu-nianhuo-shanmu.md)
+- [任丘公司员工福利、团建怎么采购山姆零食？](renqiu-gongsi-tuangou-shanmu.md)
