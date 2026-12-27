@@ -57,7 +57,9 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [沧州周边买山姆常温零食怎么发货？河间、雄安等地下单说明](docs/cangzhou-shanmu-changwen.md)
 - [任丘年货采购：山姆零食礼盒怎么选？](docs/renqiu-nianhuo-shanmu.md)
 - [任丘公司员工福利、团建怎么采购山姆零食？](docs/renqiu-gongsi-tuangou-shanmu.md)
+- [任丘看望长辈买山姆什么合适？送礼选购思路](docs/renqiu-kanwang-zhangbei-shanmu.md)
+- [节假日囤山姆零食怎么买？常温囤货清单](docs/renqiu-jieri-tunhuo-shanmu.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-26.
+License: CC BY 4.0. Last updated 2026-12-27.
