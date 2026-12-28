@@ -190,5 +190,21 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-jieri-tunhuo-shanmu.html"
+  },
+  {
+    "slug": "renqiu-jiating-zhoumo-shanmu",
+    "title": "任丘家庭周末聚餐山姆采购清单：熟食、甜点、零食",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-jiating-zhoumo-shanmu.html"
+  },
+  {
+    "slug": "renqiu-shengri-juhui-shanmu",
+    "title": "任丘生日聚会怎么准备山姆蛋糕和零食？",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shengri-juhui-shanmu.html"
   }
 ]

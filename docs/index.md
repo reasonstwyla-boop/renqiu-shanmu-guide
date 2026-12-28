@@ -48,3 +48,5 @@ description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食
 - [任丘公司员工福利、团建怎么采购山姆零食？](renqiu-gongsi-tuangou-shanmu.md)
 - [任丘看望长辈买山姆什么合适？送礼选购思路](renqiu-kanwang-zhangbei-shanmu.md)
 - [节假日囤山姆零食怎么买？常温囤货清单](renqiu-jieri-tunhuo-shanmu.md)
+- [任丘家庭周末聚餐山姆采购清单：熟食、甜点、零食](renqiu-jiating-zhoumo-shanmu.md)
+- [任丘生日聚会怎么准备山姆蛋糕和零食？](renqiu-shengri-juhui-shanmu.md)

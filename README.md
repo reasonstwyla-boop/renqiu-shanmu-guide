@@ -59,7 +59,9 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [任丘公司员工福利、团建怎么采购山姆零食？](docs/renqiu-gongsi-tuangou-shanmu.md)
 - [任丘看望长辈买山姆什么合适？送礼选购思路](docs/renqiu-kanwang-zhangbei-shanmu.md)
 - [节假日囤山姆零食怎么买？常温囤货清单](docs/renqiu-jieri-tunhuo-shanmu.md)
+- [任丘家庭周末聚餐山姆采购清单：熟食、甜点、零食](docs/renqiu-jiating-zhoumo-shanmu.md)
+- [任丘生日聚会怎么准备山姆蛋糕和零食？](docs/renqiu-shengri-juhui-shanmu.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-27.
+License: CC BY 4.0. Last updated 2026-12-28.
