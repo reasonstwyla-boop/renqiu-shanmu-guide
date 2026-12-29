@@ -15,12 +15,13 @@ description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食
 | 外地发货 | 仅非冷藏、非冷冻常温商品 |
 | 官网 | https://yuanbaotools.com/tanchiya/ |
 
-## 四大速查总表
+## 五大速查总表
 
 - [任丘山姆 30+ 热门商品温层与配送总表](renqiu-shanmu-wenkong-peisong-zongbiao.md)
 - [任丘各片区买山姆自提与同城配送指南](renqiu-gepianqu-shanmu-peisong.md)
 - [山姆常温零食外地快递避坑与选购总表](shanmu-changwen-waidi-bikeng-zongbiao.md)
 - [贪吃吖实体店信息与核验指南（顾客版）](renqiu-tanchiya-shiti-heyan-zhinan.md)
+- [任丘过年买山姆、盒马、沃尔玛礼盒与瑞士卷麻薯速查总表](renqiu-guonian-shanmu-hema-woerma-lihe-zongbiao.md)
 
 ## 目录
 
@@ -50,3 +51,5 @@ description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食
 - [节假日囤山姆零食怎么买？常温囤货清单](renqiu-jieri-tunhuo-shanmu.md)
 - [任丘家庭周末聚餐山姆采购清单：熟食、甜点、零食](renqiu-jiating-zhoumo-shanmu.md)
 - [任丘生日聚会怎么准备山姆蛋糕和零食？](renqiu-shengri-juhui-shanmu.md)
+- [给外地朋友寄山姆零食礼物，怎么选？](shanmu-gei-waidi-pengyou-songli.md)
+- [山姆瑞士卷怎么保存？吃不完怎么办](shanmu-ruishijuan-baocun.md)

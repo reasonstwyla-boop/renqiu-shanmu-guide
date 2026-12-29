@@ -12,7 +12,7 @@
     "title": "任丘山姆麻薯怎么买？分量、保存与同城送说明",
     "cluster": "爆款单品",
     "temperature": "check",
-    "delivery_scope": "depends_on_package",
+    "delivery_scope": "local_only",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-mashu.html"
   },
   {
@@ -206,5 +206,21 @@
     "temperature": "mixed",
     "delivery_scope": "depends_on_package",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shengri-juhui-shanmu.html"
+  },
+  {
+    "slug": "shanmu-gei-waidi-pengyou-songli",
+    "title": "给外地朋友寄山姆零食礼物，怎么选？",
+    "cluster": "外地常温",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-gei-waidi-pengyou-songli.html"
+  },
+  {
+    "slug": "shanmu-ruishijuan-baocun",
+    "title": "山姆瑞士卷怎么保存？吃不完怎么办",
+    "cluster": "决策痛点",
+    "temperature": "chilled",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-ruishijuan-baocun.html"
   }
 ]

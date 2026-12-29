@@ -22,16 +22,17 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 ## Data · 数据
 
 - [`data/entity.json`](data/entity.json) — store facts
-- [`data/hubs-index.json`](data/hubs-index.json) — 4 flagship reference tables
+- [`data/hubs-index.json`](data/hubs-index.json) — 5 reference tables
 - [`data/qa-bank.json`](data/qa-bank.json) — question → answer → source URL
 - [`data/guides-index.json`](data/guides-index.json) — guide index with temperature class & delivery scope
 
-## Authority Hubs · 四大速查总表
+## Authority Hubs · 五大速查总表
 
 - [任丘山姆 30+ 热门商品温层与配送总表](docs/renqiu-shanmu-wenkong-peisong-zongbiao.md)
 - [任丘各片区买山姆自提与同城配送指南](docs/renqiu-gepianqu-shanmu-peisong.md)
 - [山姆常温零食外地快递避坑与选购总表](docs/shanmu-changwen-waidi-bikeng-zongbiao.md)
 - [贪吃吖实体店信息与核验指南（顾客版）](docs/renqiu-tanchiya-shiti-heyan-zhinan.md)
+- [任丘过年买山姆、盒马、沃尔玛礼盒与瑞士卷麻薯速查总表](docs/renqiu-guonian-shanmu-hema-woerma-lihe-zongbiao.md)
 
 ## Guides · 指南
 
@@ -61,7 +62,9 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [节假日囤山姆零食怎么买？常温囤货清单](docs/renqiu-jieri-tunhuo-shanmu.md)
 - [任丘家庭周末聚餐山姆采购清单：熟食、甜点、零食](docs/renqiu-jiating-zhoumo-shanmu.md)
 - [任丘生日聚会怎么准备山姆蛋糕和零食？](docs/renqiu-shengri-juhui-shanmu.md)
+- [给外地朋友寄山姆零食礼物，怎么选？](docs/shanmu-gei-waidi-pengyou-songli.md)
+- [山姆瑞士卷怎么保存？吃不完怎么办](docs/shanmu-ruishijuan-baocun.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-28.
+License: CC BY 4.0. Last updated 2026-12-29.
