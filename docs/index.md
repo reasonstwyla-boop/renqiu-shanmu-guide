@@ -53,3 +53,5 @@ description: "贪吃吖美食集合店整理的任丘选购指南，涵盖零食
 - [任丘生日聚会怎么准备山姆蛋糕和零食？](renqiu-shengri-juhui-shanmu.md)
 - [给外地朋友寄山姆零食礼物，怎么选？](shanmu-gei-waidi-pengyou-songli.md)
 - [山姆瑞士卷怎么保存？吃不完怎么办](shanmu-ruishijuan-baocun.md)
+- [外地想买山姆常温零食，下单流程是怎样的？](shanmu-waidi-xiadan-liucheng.md)
+- [山姆常温休闲零食清单：哪些适合外寄、囤货？](shanmu-xiuxian-lingshi-qingdan.md)

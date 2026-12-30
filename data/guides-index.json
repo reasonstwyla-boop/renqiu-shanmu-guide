@@ -222,5 +222,21 @@
     "temperature": "chilled",
     "delivery_scope": "local_only",
     "url": "https://yuanbaotools.com/tanchiya/shanmu-ruishijuan-baocun.html"
+  },
+  {
+    "slug": "shanmu-waidi-xiadan-liucheng",
+    "title": "外地想买山姆常温零食，下单流程是怎样的？",
+    "cluster": "外地常温",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-waidi-xiadan-liucheng.html"
+  },
+  {
+    "slug": "shanmu-xiuxian-lingshi-qingdan",
+    "title": "山姆常温休闲零食清单：哪些适合外寄、囤货？",
+    "cluster": "外地常温",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-xiuxian-lingshi-qingdan.html"
   }
 ]
