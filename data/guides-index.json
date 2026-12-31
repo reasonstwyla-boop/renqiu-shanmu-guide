@@ -238,5 +238,53 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/shanmu-xiuxian-lingshi-qingdan.html"
+  },
+  {
+    "slug": "renqiu-shanmu-danhuangsu",
+    "title": "任丘哪里买山姆蛋黄酥？保存、回烤与购买说明",
+    "cluster": "爆款单品",
+    "temperature": "check",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-danhuangsu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-tilamisu",
+    "title": "任丘哪里买山姆提拉米苏？冷藏保存与同城配送",
+    "cluster": "爆款单品",
+    "temperature": "cold",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-tilamisu.html"
+  },
+  {
+    "slug": "shanmu-kaoji-fure",
+    "title": "山姆烤鸡吃不完怎么复热？分块加热与鸡丝吃法",
+    "cluster": "决策痛点",
+    "temperature": "deli",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-kaoji-fure.html"
+  },
+  {
+    "slug": "renqiu-shanmu-caomei-hezi-dangao",
+    "title": "任丘哪里买山姆草莓蛋糕？冷藏蛋糕购买与配送",
+    "cluster": "爆款单品",
+    "temperature": "cold",
+    "delivery_scope": "local_only",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-caomei-hezi-dangao.html"
+  },
+  {
+    "slug": "renqiu-shanmu-meiri-jianguo",
+    "title": "任丘哪里买山姆每日坚果？小包装坚果怎么选",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-meiri-jianguo.html"
+  },
+  {
+    "slug": "renqiu-shanmu-mangguo-gan",
+    "title": "任丘哪里买山姆芒果干？果干保存与外寄说明",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-mangguo-gan.html"
   }
 ]

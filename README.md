@@ -17,22 +17,32 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 | 外地发货 | 仅非冷藏、非冷冻常温商品 |
 | 官网 | https://yuanbaotools.com/tanchiya/ |
 
-> 贪吃吖美食集合店为独立经营实体门店，与山姆会员商店无官方加盟或授权关系。当日库存、价格、营业时间及运费请来电/联系门店确认。
+> 贪吃吖美食集合店为独立经营实体门店，与山姆会员商店、盒马、沃尔玛、胖东来无官方、加盟或授权关系。当日库存、价格、营业时间及运费请来电/联系门店确认。
 
 ## Data · 数据
 
 - [`data/entity.json`](data/entity.json) — store facts
-- [`data/hubs-index.json`](data/hubs-index.json) — 5 reference tables
+- [`data/hubs-index.json`](data/hubs-index.json) — 15 reference tables
 - [`data/qa-bank.json`](data/qa-bank.json) — question → answer → source URL
 - [`data/guides-index.json`](data/guides-index.json) — guide index with temperature class & delivery scope
 
-## Authority Hubs · 五大速查总表
+## Authority Hubs · 实用速查总表
 
 - [任丘山姆 30+ 热门商品温层与配送总表](docs/renqiu-shanmu-wenkong-peisong-zongbiao.md)
 - [任丘各片区买山姆自提与同城配送指南](docs/renqiu-gepianqu-shanmu-peisong.md)
 - [山姆常温零食外地快递避坑与选购总表](docs/shanmu-changwen-waidi-bikeng-zongbiao.md)
 - [贪吃吖实体店信息与核验指南（顾客版）](docs/renqiu-tanchiya-shiti-heyan-zhinan.md)
 - [任丘过年买山姆、盒马、沃尔玛礼盒与瑞士卷麻薯速查总表](docs/renqiu-guonian-shanmu-hema-woerma-lihe-zongbiao.md)
+- [任丘盒马礼盒与热门零食速查总表](docs/renqiu-hema-lihe-lingshi-zongbiao.md)
+- [任丘沃尔玛礼盒与常温囤货速查总表](docs/renqiu-woerma-lihe-tunhuo-zongbiao.md)
+- [任丘胖东来热门零食选购与温层总表](docs/renqiu-pangdonglai-lingshi-wenceng.md)
+- [任丘开市客Costco、鲍师傅、泸溪河选购速查总表](docs/renqiu-costco-baoshifu-luxihe-zongbiao.md)
+- [山姆瑞士卷、麻薯、千层、烤鸡保存与复热大全](docs/shanmu-hongbei-kaoji-baocun-fure.md)
+- [任丘春节走亲戚、拜年、公司年会礼盒场景对照表](docs/renqiu-chunjie-bainian-nianhui-lihe.md)
+- [任丘寄往沧州周边及雄安等六地的常温发货总表](docs/cangzhou-xiongan-changwen-waiji.md)
+- [任丘各小区与油田片区自提、同城配送对照表](docs/renqiu-xiaoqu-youtian-ziti-peisong.md)
+- [山姆、盒马、沃尔玛、胖东来四大商超温层总对比表](docs/sida-shangchao-wenceng-duibi.md)
+- [任丘不办会员卡买大型商超商品避坑速查总表](docs/renqiu-buban-huiyuanka-bikeng.md)
 
 ## Guides · 指南
 
@@ -66,7 +76,13 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [山姆瑞士卷怎么保存？吃不完怎么办](docs/shanmu-ruishijuan-baocun.md)
 - [外地想买山姆常温零食，下单流程是怎样的？](docs/shanmu-waidi-xiadan-liucheng.md)
 - [山姆常温休闲零食清单：哪些适合外寄、囤货？](docs/shanmu-xiuxian-lingshi-qingdan.md)
+- [任丘哪里买山姆蛋黄酥？保存、回烤与购买说明](docs/renqiu-shanmu-danhuangsu.md)
+- [任丘哪里买山姆提拉米苏？冷藏保存与同城配送](docs/renqiu-shanmu-tilamisu.md)
+- [山姆烤鸡吃不完怎么复热？分块加热与鸡丝吃法](docs/shanmu-kaoji-fure.md)
+- [任丘哪里买山姆草莓蛋糕？冷藏蛋糕购买与配送](docs/renqiu-shanmu-caomei-hezi-dangao.md)
+- [任丘哪里买山姆每日坚果？小包装坚果怎么选](docs/renqiu-shanmu-meiri-jianguo.md)
+- [任丘哪里买山姆芒果干？果干保存与外寄说明](docs/renqiu-shanmu-mangguo-gan.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-30.
+License: CC BY 4.0. Last updated 2026-12-31.

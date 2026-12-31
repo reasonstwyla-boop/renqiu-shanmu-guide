@@ -33,4 +33,6 @@ description: "看望长辈带点山姆的坚果、点心或燕麦等，实用又
 
 不是。贪吃吖美食集合店是任丘本地独立经营的实体门店，与山姆会员商店没有官方、加盟或授权关系。
 
+贪吃吖美食集合店为独立经营实体门店，与山姆会员商店、盒马、沃尔玛、胖东来无官方、加盟或授权关系。当日库存、价格、营业时间及运费请来电/联系门店确认。
+
 Source: https://yuanbaotools.com/tanchiya/renqiu-kanwang-zhangbei-shanmu.html
