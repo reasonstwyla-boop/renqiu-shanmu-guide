@@ -82,7 +82,13 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [任丘哪里买山姆草莓蛋糕？冷藏蛋糕购买与配送](docs/renqiu-shanmu-caomei-hezi-dangao.md)
 - [任丘哪里买山姆每日坚果？小包装坚果怎么选](docs/renqiu-shanmu-meiri-jianguo.md)
 - [任丘哪里买山姆芒果干？果干保存与外寄说明](docs/renqiu-shanmu-mangguo-gan.md)
+- [任丘哪里买山姆猪肉脯？肉脯零食保存与外寄](docs/renqiu-shanmu-zhuroupu.md)
+- [任丘哪里买山姆冻干草莓？冻干水果保存方法](docs/renqiu-shanmu-donggan-caomei.md)
+- [任丘哪里买山姆苏打饼干？饼干保存与外寄说明](docs/renqiu-shanmu-sudabinggan.md)
+- [任丘哪里买山姆黑松露薯片？薯片购买与外寄说明](docs/renqiu-shanmu-heisonglu-shupian.md)
+- [哪些山姆商品不能寄外地？一张表说清](docs/shanmu-waidi-bunengji.md)
+- [山姆大包装零食吃不完怎么办？分装与保存技巧](docs/shanmu-dabaozhuang-zenme-chi.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2026-12-31.
+License: CC BY 4.0. Last updated 2027-01-01.

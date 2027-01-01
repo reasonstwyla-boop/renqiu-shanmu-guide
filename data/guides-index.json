@@ -286,5 +286,53 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-mangguo-gan.html"
+  },
+  {
+    "slug": "renqiu-shanmu-zhuroupu",
+    "title": "任丘哪里买山姆猪肉脯？肉脯零食保存与外寄",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-zhuroupu.html"
+  },
+  {
+    "slug": "renqiu-shanmu-donggan-caomei",
+    "title": "任丘哪里买山姆冻干草莓？冻干水果保存方法",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-donggan-caomei.html"
+  },
+  {
+    "slug": "renqiu-shanmu-sudabinggan",
+    "title": "任丘哪里买山姆苏打饼干？饼干保存与外寄说明",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-sudabinggan.html"
+  },
+  {
+    "slug": "renqiu-shanmu-heisonglu-shupian",
+    "title": "任丘哪里买山姆黑松露薯片？薯片购买与外寄说明",
+    "cluster": "爆款单品",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-shanmu-heisonglu-shupian.html"
+  },
+  {
+    "slug": "shanmu-waidi-bunengji",
+    "title": "哪些山姆商品不能寄外地？一张表说清",
+    "cluster": "外地常温",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-waidi-bunengji.html"
+  },
+  {
+    "slug": "shanmu-dabaozhuang-zenme-chi",
+    "title": "山姆大包装零食吃不完怎么办？分装与保存技巧",
+    "cluster": "决策痛点",
+    "temperature": "ambient",
+    "delivery_scope": "local_and_nationwide",
+    "url": "https://yuanbaotools.com/tanchiya/shanmu-dabaozhuang-zenme-chi.html"
   }
 ]
