@@ -334,5 +334,53 @@
     "temperature": "ambient",
     "delivery_scope": "local_and_nationwide",
     "url": "https://yuanbaotools.com/tanchiya/shanmu-dabaozhuang-zenme-chi.html"
+  },
+  {
+    "slug": "renqiu-hema-nianhuo-lihe",
+    "title": "任丘哪里买盒马年货礼盒？按拜年顺序挑口味和日期",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-hema-nianhuo-lihe.html"
+  },
+  {
+    "slug": "renqiu-woerma-nianhuo-lihe",
+    "title": "任丘哪里买沃尔玛年货礼盒？走亲戚前看清箱规和提袋",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-woerma-nianhuo-lihe.html"
+  },
+  {
+    "slug": "renqiu-pangdonglai-lingshi-nianhuo",
+    "title": "任丘买胖东来零食年货，过年待客怎么备？",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-pangdonglai-lingshi-nianhuo.html"
+  },
+  {
+    "slug": "renqiu-bainian-anhu-songli",
+    "title": "任丘春节拜年送什么？按户挑礼盒，走亲戚少重样",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-bainian-anhu-songli.html"
+  },
+  {
+    "slug": "renqiu-huiniangjia-nianli",
+    "title": "春节从任丘回娘家，给父母的年礼和全家分享装怎么搭？",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-huiniangjia-nianli.html"
+  },
+  {
+    "slug": "renqiu-nianhui-choujiang-lihe",
+    "title": "任丘公司年会抽奖礼盒怎么配？奖项、数量和交接清单",
+    "cluster": "本地场景",
+    "temperature": "mixed",
+    "delivery_scope": "depends_on_package",
+    "url": "https://yuanbaotools.com/tanchiya/renqiu-nianhui-choujiang-lihe.html"
   }
 ]

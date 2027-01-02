@@ -88,7 +88,13 @@ where to buy locally, storage by temperature class, same-city delivery, and whic
 - [任丘哪里买山姆黑松露薯片？薯片购买与外寄说明](docs/renqiu-shanmu-heisonglu-shupian.md)
 - [哪些山姆商品不能寄外地？一张表说清](docs/shanmu-waidi-bunengji.md)
 - [山姆大包装零食吃不完怎么办？分装与保存技巧](docs/shanmu-dabaozhuang-zenme-chi.md)
+- [任丘哪里买盒马年货礼盒？按拜年顺序挑口味和日期](docs/renqiu-hema-nianhuo-lihe.md)
+- [任丘哪里买沃尔玛年货礼盒？走亲戚前看清箱规和提袋](docs/renqiu-woerma-nianhuo-lihe.md)
+- [任丘买胖东来零食年货，过年待客怎么备？](docs/renqiu-pangdonglai-lingshi-nianhuo.md)
+- [任丘春节拜年送什么？按户挑礼盒，走亲戚少重样](docs/renqiu-bainian-anhu-songli.md)
+- [春节从任丘回娘家，给父母的年礼和全家分享装怎么搭？](docs/renqiu-huiniangjia-nianli.md)
+- [任丘公司年会抽奖礼盒怎么配？奖项、数量和交接清单](docs/renqiu-nianhui-choujiang-lihe.md)
 
 Full illustrated versions: https://yuanbaotools.com/tanchiya/
 
-License: CC BY 4.0. Last updated 2027-01-01.
+License: CC BY 4.0. Last updated 2027-01-02.
